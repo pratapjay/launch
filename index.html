@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Website Launch</title>
+<link rel="stylesheet" href="style.css" />
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+
+<video autoplay muted loop id="bgVideo">
+    <source src="video.mp4" type="video/mp4">
+</video>
+
+<canvas id="threeCanvas"></canvas>
+
+<div class="overlay">
+
+  <div class="toggle">
+    <button onclick="toggleTheme()">🌙</button>
+  </div>
+
+  <div class="card">
+    <img src="/public/logo.png" id="logo" />
+    <h1 id="headline">Launching Soon</h1>
+    <div id="countdown"></div>
+    <button onclick="startLaunch()">Start</button>
+
+    <div id="launchSection">
+      <h2>🎉 We Are Live!</h2>
+      <p id="typingUrl"></p>
+    </div>
+  </div>
+</div>
+
+<img src="logo.png" id="logo">
+<audio id="bgMusic" src="bg-music.mp3"></audio>
+<audio id="launchSound" src="launch.mp3"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
